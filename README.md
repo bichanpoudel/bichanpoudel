@@ -30,6 +30,13 @@ An open-source financial charting library with its own canvas engine: 157 indica
 </tr>
 </table>
 
+## More tools for your own PC
+
+- **[Text Extractor](https://github.com/bichanpoudel/text-extractor)** reads the text in images and PDFs, in English, Nepali and Hindi. Rust.
+- **[Kokoro TTS Studio](https://github.com/bichanpoudel/kokoro-tts-studio)** turns long text into natural speech with subtitles. Python.
+- **[Scrapper](https://github.com/bichanpoudel/scrapper)** saves the main text of many web pages as one clean file. Python.
+- **[Z-Anime Batch](https://github.com/bichanpoudel/z-anime-batch)** makes many images in ComfyUI from one prompt file. Python.
+
 ## For students in Nepal
 
 - **[Class 12 GPA Calculator](https://bichanpoudel.github.io/class-12-gpa-calculator/)** works out the GPA of NEB Science students from their marks. [Source](https://github.com/bichanpoudel/class-12-gpa-calculator)
