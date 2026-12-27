@@ -37,3 +37,5 @@ An open-source financial charting library with its own canvas engine: 157 indica
 ---
 
 [NEB Notes](https://www.iswori.com.np/) · [LinkedIn](https://www.linkedin.com/in/bichanpoudel/)
+
+<sub>This page was made by Claude, even this line.</sub>
