@@ -17,11 +17,13 @@ An open-source financial charting library with its own canvas engine: 157 indica
 <tr>
 <td width="50%" valign="top">
 <h3><img src="https://raw.githubusercontent.com/bichanpoudel/filEx/main/crates/rf-app/assets/filex.png" alt="" width="28"> filEx</h3>
+<p><a href="https://github.com/bichanpoudel/filEx"><img src="https://raw.githubusercontent.com/bichanpoudel/filEx/main/docs/images/filex-dark.png" alt="filEx showing a folder with folder sizes and a picture preview" width="100%"></a></p>
 <p>A fast file manager for Windows 11 that can take File Explorer's place. Folder sizes, instant search, tabs, two panes and a clean-up page. Based on RustyFiles.</p>
 <p><a href="https://github.com/bichanpoudel/filEx/releases/latest"><b>Download</b></a> · <a href="https://github.com/bichanpoudel/filEx">Source</a></p>
 </td>
 <td width="50%" valign="top">
 <h3><img src="https://raw.githubusercontent.com/bichanpoudel/glimpsee/main/assets/icon.png" alt="" width="28"> Glimpsee</h3>
+<p><a href="https://github.com/bichanpoudel/glimpsee"><img src="https://raw.githubusercontent.com/bichanpoudel/glimpsee/main/assets/screenshot.png" alt="Glimpsee showing a PDF with page thumbnails" width="100%"></a></p>
 <p>A small, lightweight viewer for PDFs, images, text and any other file, with no browser engine inside.</p>
 <p><a href="https://github.com/bichanpoudel/glimpsee/releases/latest"><b>Download</b></a> · <a href="https://github.com/bichanpoudel/glimpsee">Source</a></p>
 </td>
